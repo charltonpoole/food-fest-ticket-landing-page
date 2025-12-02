@@ -3,7 +3,7 @@
     <div class="container">
 
       <Header 
-        title="Tech Conference 2025" 
+        title="Food Fest 2025" 
         description="Choose your ticket tier"
       />
 
